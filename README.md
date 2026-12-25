@@ -1,48 +1,35 @@
 
-<p align="center"><img src="https://i.giphy.com/RThN0hOS2GO4M.gif" /></p>
+<p align="center"><img src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif" /></p>
 <!-- Animated Header -->
 <h1 align="center">
-  Hi, I'm Kartik Tripathi
+  Hey, I'm Kartik
 </h1>
 
 <h3 align="center">
-  Front-end Developer | Open Source Contributor | Competitive Programmer
+  Developer | OS Contributor | Problem Solver
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=44&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Building+Cool+Projects;Contributing+to+Open+Source;Expanding+Tech+Stack" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Bebas+Neue&size=44&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Building+Cool+Projects;Reviewing+sloppy+PRs;Expanding+Tech+Stack" alt="Typing SVG" />
 </p>
 
 ---
 
 ## About Me  
 
--  Student, Developer and an Open-Source Contributor
--  Interested in **Full Stack Development + Open Source**
--  I listen to a load of music and love watching Formula One.
--  Goal: Make 2,000+ legitimate contributions
+-  Engineering Student, Developer and an Open-Source Contributor and Reviewer @sugarlabs
+-  Interested in **DevOps and System Design**
+-  I listen to a load of music and love watching Formula One when I don't work.
+-  **Goal**: Polish up my personal projects which are rotting right now.
 -  Fun fact: I love building projects that look clean & modern, but I don't move on until it's done.
 
 ---
 
 ## Tech Stack  
 
-### Languages  
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,cpp,go" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,cpp,go,react,electron,next,html,css,nodejs,express,postgres,mongodb,prisma,next,django,supabase,git,npm,github,docker,postman,gcp,githubactions,vercel,netlify,tailwind,figma" />
 </p>
-
-### Frontend  
-<p>
-  <img src="https://skillicons.dev/icons?i=react,next,html,css,tailwind,figma" />
-</p>
-
-### Backend & Tools  
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,next,django,supabase,git,github,docker,postman" />
-</p>
-
----
 
 ## Currently Learning  
 
