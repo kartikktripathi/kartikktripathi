@@ -46,5 +46,5 @@
   <img src="https://github-readme-stats-8lew.vercel.app/api?username=kartikktripathi&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86400" alt="Kartik's GitHub Stats" />
 </p>
 
-<p>You can try finding me <a href="https://drive.google.com/file/d/1qbsAbAXEKOzPIOe8lJ9J9wWXf00A2Wma/view?usp=sharing">here</a></p>
+<p>You can try finding me <a href="https://www.linkedin.com/in/kartik-tripathi103/">here</a></p>
 </div>
