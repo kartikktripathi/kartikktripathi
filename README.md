@@ -20,7 +20,7 @@
 ## About Me
 
 <p align="center">
-  Engineering Student, Developer and an Open-Source Contributor and Reviewer @sugarlabs <br />
+  Engineering Student, Developer and an Open-Source Contributor and Reviewer <a href="https://github.com/sugarlabs">@sugarlabs</a> <br />
   Interested in <strong>DevOps and System Design</strong>.<br />
   I listen to a load of music and love watching Formula One when I don't work.<br />
   <strong>Goal:</strong> Polish up my personal projects which are rotting right now.<br />
